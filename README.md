@@ -1,5 +1,10 @@
 # React Native Todo App
 
+![React Native](https://img.shields.io/badge/React%20Native-20232A?style=flat&logo=react&logoColor=61DAFB)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![Android](https://img.shields.io/badge/Android-3DDC84?style=flat&logo=android&logoColor=black)
+![Jest](https://img.shields.io/badge/Jest-C21325?style=flat&logo=jest&logoColor=white)
+
 A simple to-do list app for Android and iOS, built with React Native function components and hooks.
 
 | Task list | Adding a task |
@@ -54,3 +59,7 @@ asserts/                      Icons
 ## Known limitations
 
 Tasks are kept in memory, so they're lost when the app closes.
+
+## Author
+
+**Pulasthi Gunasekara** · [GitHub](https://github.com/PulasthiTharaka) · [Portfolio](https://portfolio-9b9f7.web.app)
